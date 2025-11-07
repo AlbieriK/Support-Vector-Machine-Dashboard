@@ -1,0 +1,9 @@
+Antes de ejecutar el proyecto, es necesario crear y activar un entorno 
+de Python, e instalar todas las dependencias necesarias :)
+ 
+ejecuta el siguiente comando para instalar todas las librerías 
+y módulos que el proyecto requiere:
+
+'pip install -r requirements.txt '
+
+
